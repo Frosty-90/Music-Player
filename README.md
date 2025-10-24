@@ -111,7 +111,7 @@ nodemon index.js
 
 - clone the repository
    ```sh
-   git clone https://github.com/your_username_/Project-Name.git
+   git clone https://github.com/Frosty-90/Music-Player.git
    ```
 - navigate to the backend project directory and install all dependencies
   ```sh
