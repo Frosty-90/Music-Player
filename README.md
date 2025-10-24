@@ -1,4 +1,4 @@
-# Roam music player
+# Music Player
 
 ## Lets you add and listen to songs, create playlists, search for songs added in the player and more
 
